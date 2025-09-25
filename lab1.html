@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>FORM</title>
+</head>
+<body>
+ <fieldset>
+ 	<!-- A field -->
+ <legend>Personal Details</legend>	
+ 	<form>
+ 		<!-- A form -->
+ 		<!-- Name -->
+ 		<label for="Name"><b>Name:</b></label><br>
+ 		<input type="text" name="Name" value="" placeholder="please enter your name" maxlength="25" required><br>
+ 		<!-- Email -->
+ 		<label for="email"><b>Email:</b></label><br>
+ 		<input type="email" name="Email" placeholder="please enter your Email" value="test@example.com" required autofocus><br>
+ 		<!-- Password -->
+              <label for="Password"><b>Password:</b></label><br>
+ 		<input type="Password" name="Password" value="" maxlength="6" placeholder="Password Please" required><br>
+ 		<!-- Employement Status -->
+ 		<label for="Category"><b>Category:</b></label><br>
+ 		<select id="Employement" name="Employement" required>
+ 			<option value="Student">Student</option>
+ 			<option value="Employee">Employee</option>
+ 			<option value="Freelancer" selected>Freelancer</option>	
+ 		</select><br>
+ 		<!-- Event-Date -->
+ 		<label for="EventDate"><b>Event-Date:</b></label><br>
+ 		<input type="date" name="Event-Date" required><br><br>
+ 		<!-- No-Of-Tickets -->
+ 		<label for="NoOfTickets"><b>No-Of-Tickets:</b></label><br>
+ 		<input type="radio" name="ticket" value="1-Ticket" required>1-Ticket<br>
+ 		<input type="radio" name="ticket" ticketvalue="2-Ticket" checked>2-Ticket<br>
+ 		<input type="radio" name="ticket" value="3-Ticket" >3-Ticket<br>
+ 		<!-- Online Payment -->
+ 		<input type="checkbox" name="Online Payment" required><b>Online Payment</b><br>
+ 		<!-- Notes -->
+ 		<label for="Notes"><b>Notes:</b></label><br>
+ 		<textarea id="notes" name="notes" placeholder="Please Add Notes"></textarea>
+ 		<br>
+ 		<!-- Submit -->
+ 		<input type="submit" name="Submit" onclick="alert('Please Fill The Form!')";">
+ 	</form>
+ </fieldset>
+</body>
+</html>
